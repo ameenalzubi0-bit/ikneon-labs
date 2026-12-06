@@ -1,0 +1,5 @@
+:root{
+ --petrol:#093E3E; --clay:#BE5935; --ivory:#FCF6E9; --paper:#FAF9F5;
+ --text:#182C2A; --muted:#52645E; --rule:#D2D7CC; --action:#914025; --focus:#006B69;
+ --edge:#788B85; --radius:2px; --unit:4px; --font:Roboto,Arial,sans-serif;
+}

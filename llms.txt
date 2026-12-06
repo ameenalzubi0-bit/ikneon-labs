@@ -1,0 +1,39 @@
+# IKNEON Labs
+
+> Desktop tools for X-ray diffraction, thin-film optics and neural simulation, built by IKNEON Labs in Amman. Developer: Amin Ahmad Amin Al-Zu'bi (ORCID 0009-0004-3069-9622), Amman, Jordan.
+
+The site is available in 12 languages (en, ar, zh, es, ru, fr, de, pt, ja, ko, hi, tr); English is the reference text.
+
+## Programs
+
+- [PhaseLens](https://ameenalzubi0-bit.github.io/ikneon-labs/en/phaselens/): A Windows application for powder XRD: import a measured pattern, prepare it step by step, find peaks, identify phases against a reference library, estimate amounts and write a report that records every setting. Version 1.0.0 (2026-11-23), free closed beta, Windows 10/11. DOI 10.5281/zenodo.24478793. Contact phaselenss@gmail.com.
+- [PUMA Analyzer](https://ameenalzubi0-bit.github.io/ikneon-labs/en/puma/): A Windows application that estimates the thickness and optical constants (n, k) of a thin film from a transmission spectrum, using a physics-based transmittance model and nonlinear global optimisation. Version 3.1.5 (2026-09-14), Windows. DOI 10.5281/zenodo.22754425. Contact AmiinAlzubii@gmail.com.
+- [NeuroStim Lab](https://ameenalzubi0-bit.github.io/ikneon-labs/en/neurostim/): A desktop platform in development for computational research on neuronal membrane dynamics and action potentials under external electrical and magnetic stimulation. Status: in development, no download yet.
+
+## Methods
+
+- [PhaseLens methods and equations](https://ameenalzubi0-bit.github.io/ikneon-labs/en/phaselens/methods/)
+- [PUMA Analyzer methods and equations](https://ameenalzubi0-bit.github.io/ikneon-labs/en/puma/methods/)
+- [Glossary](https://ameenalzubi0-bit.github.io/ikneon-labs/en/glossary/)
+
+## PhaseLens 1.0.0 validation
+
+- Qualitative search, pure-phase set (Recall@10): 0.9967 (target ≥ 0.95; met)
+- Quantification, IUCr CPD round robin, set A (mean absolute error): 2.44 wt% (target ≤ 3 wt%; met)
+- Quantification, IUCr CPD round robin, set B (mean absolute error): 3.39 wt% (target ≤ 3 wt%; not met)
+- Open and prepare 100 000 points (cold / warm): 1.06 s / 0.35 s (target —; met)
+- First plot frame, 100 000 points (cold): 4.6 s (target —; not met)
+- Full peak search, single phases (cold / warm): 17–32 s / 2–5 s (target < 10 s; not met)
+- Installed-application UI tests: 33 / 33 (target 33; met)
+- Signed update checks: 39 / 39 (target 39; met)
+
+## Docs
+
+- [User guides](https://ameenalzubi0-bit.github.io/ikneon-labs/en/docs/)
+- [Release repository, PhaseLens](https://github.com/ameenalzubi0-bit/PhaseLens-releases)
+- [Release repository, PUMA Analyzer](https://github.com/ameenalzubi0-bit/puma-analyzer-releases)
+
+## Optional
+
+- [News and releases](https://ameenalzubi0-bit.github.io/ikneon-labs/en/news/)
+- [About](https://ameenalzubi0-bit.github.io/ikneon-labs/en/about/)
