@@ -1,0 +1,3 @@
+# This repository holds only the built IKNEON Labs website (Astro output).
+# Mark it as generated so GitHub does not label the repository as HTML.
+* linguist-generated
