@@ -6,7 +6,7 @@ The site is available in 12 languages (en, ar, zh, es, ru, fr, de, pt, ja, ko, h
 
 ## Programs
 
-- [PhaseLens](https://ameenalzubi0-bit.github.io/ikneon-labs/en/phaselens/): A Windows application for powder XRD: import a measured pattern, prepare it step by step, find peaks, identify phases against a reference library, estimate amounts and write a report that records every setting. Version 1.5.0 (2026-12-24), free closed beta, Windows 10/11. DOI 10.5281/zenodo.24478793. Contact phaselenss@gmail.com.
+- [PhaseLens](https://ameenalzubi0-bit.github.io/ikneon-labs/en/phaselens/): A Windows application for powder XRD: import a measured pattern, prepare it step by step, find peaks, identify phases against a reference library, estimate amounts and write a report that records every setting. Version 1.0.0 (2026-11-23), free closed beta, Windows 10/11. DOI 10.5281/zenodo.24478793. Contact phaselenss@gmail.com.
 - [PUMA Analyzer](https://ameenalzubi0-bit.github.io/ikneon-labs/en/puma/): A Windows application that estimates the thickness and optical constants (n, k) of a thin film from a transmission spectrum, using a physics-based transmittance model and nonlinear global optimisation. Version 3.1.5 (2026-09-14), Windows. DOI 10.5281/zenodo.22754425. Contact AmiinAlzubii@gmail.com.
 - [NeuroStim Lab](https://ameenalzubi0-bit.github.io/ikneon-labs/en/neurostim/): A desktop platform in development for computational research on neuronal membrane dynamics and action potentials under external electrical and magnetic stimulation. Status: in development, no download yet.
 
